@@ -33,6 +33,6 @@
     "@noble/secp256k1": "^3.1.0",
     "@scure/bip32": "^2.2.0",
     "bip39": "^3.1.0",
-    "casper-js-sdk": "^5.0.12"
+    "casper-js-sdk": "^5.0.13"
   }
 }
